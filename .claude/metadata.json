@@ -1,0 +1,21 @@
+{
+  "version": "1.3.1",
+  "name": "claudekit-marketing",
+  "description": "Claude Code toolkit for sales and marketing automation - content creation, campaign management, SEO optimization, and lead generation.",
+  "buildDate": "2026-03-28T20:06:21.660Z",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/claudekit/claudekit-marketing.git"
+  },
+  "download": {
+    "lastDownloadedAt": null,
+    "downloadedBy": null,
+    "installCount": 0
+  },
+  "deletions": [
+    "skills/ck-help",
+    "commands/ckm/ck-help.md",
+    "commands/mkt/**",
+    "commands/mkt"
+  ]
+}
